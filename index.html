@@ -56,7 +56,7 @@ a{color:inherit}
 .drape{position:absolute;top:0;left:0;width:min(40vw,380px);height:80%;z-index:1;opacity:.75;pointer-events:none;animation:sway 9s ease-in-out infinite alternate;transform-origin:0 0}
 .drape.r{left:auto;right:0;transform:scaleX(-1);transform-origin:100% 0;animation-name:sway-r}
 @keyframes sway{to{transform:skewX(1.5deg)}}@keyframes sway-r{from{transform:scaleX(-1)}to{transform:scaleX(-1) skewX(1.5deg)}}
-.bism{font:400 clamp(44px,9vw,62px)/1.2 var(--ar);color:var(--gold-d);margin:0}
+.bism{font:400 min(46px,6.4vw)/1.5 var(--ar);color:var(--gold-d);white-space:nowrap;margin:0}
 .top .caps{font-size:11px;color:var(--wine-l);margin:6px 0 0}
 .bottom{margin-top:auto;display:flex;flex-direction:column;align-items:center}
 .couple{margin:0;font:500 clamp(36px,8.6vw,62px)/1.08 var(--serif);letter-spacing:.07em;text-transform:uppercase;color:var(--wine-d)}
@@ -86,7 +86,7 @@ a{color:inherit}
 .verse{position:relative;overflow:hidden;color:#f6e6e3;padding:clamp(70px,10vw,120px) max(6vw,20px) 0;background:radial-gradient(120% 80% at 85% 20%,#9a3440 0%,transparent 55%),radial-gradient(90% 70% at 10% 90%,#3d0d14 0%,transparent 60%),linear-gradient(135deg,#7a2230,#5a1520 55%,#4b1119)}
 .verse::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400'%3E%3Cpath d='M-50 120 C120 40 260 220 420 130 S700 60 700 60' stroke='%23ffffff' stroke-opacity='.05' stroke-width='40' fill='none'/%3E%3Cpath d='M-50 300 C150 220 300 380 480 280 S700 240 700 240' stroke='%23ffffff' stroke-opacity='.04' stroke-width='60' fill='none'/%3E%3C/svg%3E") center/cover;pointer-events:none}
 .verse .in{position:relative;z-index:1;max-width:760px;margin:0 auto}
-.verse .bism{font-size:clamp(46px,8vw,64px);color:var(--gold-l);text-align:left}
+.verse .bism{font-size:min(50px,6vw);color:var(--gold-l);text-align:left}
 .verse .caps{font-size:11px;color:#e7c9c4;margin:4px 0 30px}
 blockquote{margin:0;padding-left:22px;border-left:1px solid rgba(226,196,143,.6);font:italic 400 clamp(20px,3vw,24px)/1.55 var(--serif);color:#fbeeea}
 .verse cite{display:block;margin-top:14px;font:500 11px/1 var(--caps);letter-spacing:.22em;font-style:normal;color:#f0d6d1}
@@ -161,6 +161,35 @@ footer .ven{font:500 11px/1.9 var(--caps);letter-spacing:.2em;color:#e2c0ba;marg
 .share .btn{width:auto;padding:0 22px;margin:0;background:transparent;color:#f8e9e6;border-color:rgba(226,196,143,.6)}
 .toast{min-height:24px;margin:14px 0 0;font-style:italic;color:var(--gold-l)}
 
+
+/* wishes */
+[hidden]{display:none!important}
+.wishes{background:linear-gradient(180deg,#fbf4f3,var(--blush))}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wform{display:grid;gap:10px;margin-top:34px}
+.wform input,.wform textarea{width:100%;font:italic 400 20px/1.5 var(--serif);color:var(--ink);background:rgba(255,253,252,.92);border:0;border-bottom:2px solid #dcb3b6;border-radius:12px 12px 0 0;padding:16px 20px;resize:vertical}
+.wform input:focus,.wform textarea:focus{outline:none;border-bottom-color:var(--wine)}
+.wform ::placeholder{color:#9a777b}
+.wsend{margin-top:14px;min-height:56px;border:0;background:var(--wine-d);color:#f8e9e6;font:500 13px/1 var(--caps);letter-spacing:.3em;text-transform:uppercase;cursor:pointer;transition:background .2s}
+.wsend:hover{background:var(--wine)}
+.wsend:disabled{opacity:.6;cursor:wait}
+.wnote{min-height:26px;margin:6px 0 0;font-style:italic;color:var(--wine-l)}
+.wcount{display:flex;align-items:center;gap:10px;margin-top:40px}
+.wcount svg{width:16px;height:16px;color:var(--gold)}
+.wlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.wcard{background:rgba(255,253,252,.94);border:1px solid var(--line);padding:26px 26px 20px}
+.whead{display:flex;align-items:center;gap:14px}
+.wav{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--wine-l),#b5626c);color:#fff;font:500 15px/1 var(--caps);letter-spacing:.04em}
+.wname{font:italic 500 23px/1.2 var(--serif);color:var(--wine-d);margin:0;overflow-wrap:anywhere}
+.wdate{font:500 11px/1.3 var(--caps);letter-spacing:.16em;color:var(--soft);margin:3px 0 0}
+.wmsg{font:italic 400 19px/1.65 var(--serif);color:var(--ink);margin:16px 0 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.wlike{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--wine);cursor:pointer;font:500 15px/1 var(--serif)}
+.wlike svg{width:18px;height:18px}
+.wlike.on svg{fill:var(--wine-l)}
+.wempty{font-style:italic;color:var(--soft);margin-top:14px}
+.wmore{margin-top:22px}
+@media(max-width:620px){.wlist{grid-template-columns:minmax(0,1fr)}.wcard{padding:22px 18px 18px}}
+
 /* petals */
 .petals{position:fixed;inset:0;pointer-events:none;z-index:12;overflow:hidden}
 .pt{position:absolute;top:-30px;left:var(--x);width:var(--s);height:calc(var(--s)*.82);border-radius:150% 0 150% 0;background:var(--c);opacity:.88;animation:fall var(--d) linear var(--dl) infinite}
@@ -189,7 +218,7 @@ footer .ven{font:500 11px/1.9 var(--caps);letter-spacing:.2em;color:#e2c0ba;marg
 
 <nav class="nav" aria-label="Sections">
   <span class="mono">N &amp; A</span>
-  <ul><li><a href="#events">Events</a></li><li><a href="#family">Family</a></li><li><a href="#blessings">Blessings</a></li></ul>
+  <ul><li><a href="#events">Events</a></li><li><a href="#family">Family</a></li><li><a href="#wishes">Wishes</a></li></ul>
   <span class="progress" id="progress"></span>
 </nav>
 
@@ -305,6 +334,26 @@ footer .ven{font:500 11px/1.9 var(--caps);letter-spacing:.2em;color:#e2c0ba;marg
   </div>
 </section>
 
+<section class="sec wishes" id="wishes">
+  <div class="in">
+    <p class="label">Your blessings</p>
+    <h2>Send your<br><em>heartfelt wishes</em></h2>
+    <span class="rule"></span>
+    <form class="wform" id="wForm" novalidate>
+      <label class="vh" for="wName">Your name</label>
+      <input id="wName" maxlength="60" placeholder="Your name" autocomplete="name">
+      <label class="vh" for="wMsg">Your message</label>
+      <textarea id="wMsg" maxlength="600" rows="4" placeholder="Your message of love &amp; blessing..."></textarea>
+      <button class="wsend" id="wSend" type="submit">Send your wish</button>
+      <p class="wnote" id="wNote" role="status"></p>
+    </form>
+    <p class="label wcount" id="wCount" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg><span id="wCountT"></span></p>
+    <div class="wlist" id="wList" aria-live="polite"></div>
+    <p class="wempty" id="wEmpty" hidden>Be the first to send your du'a and wishes to Nidha &amp; Anas.</p>
+    <button class="btn wmore" id="wMore" type="button" hidden>Load older wishes</button>
+  </div>
+</section>
+
 <footer>
   <p class="w">With love &amp; du'a</p>
   <p class="d">26 December 2026 · Dharmadam, Kerala</p>
@@ -382,6 +431,49 @@ footer .ven{font:500 11px/1.9 var(--caps);letter-spacing:.2em;color:#e2c0ba;marg
     const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}},{threshold:.12});
     rv.forEach(n=>io.observe(n));
   }else rv.forEach(n=>n.classList.add('in'));
+
+
+  // wishes wall (Firebase Realtime Database, REST)
+  const DB='https://nidha-anas-wishes-default-rtdb.asia-southeast1.firebasedatabase.app/wishes';
+  let wishes=[],shown=6,liked={};
+  try{liked=JSON.parse(localStorage.getItem('na-liked')||'{}')}catch(e){}
+  const ini=n=>n.trim().split(/\s+/).slice(0,2).map(w=>w[0]||'').join('').toUpperCase();
+  const fmt=ts=>{try{return new Date(ts).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit',hour12:true}).toUpperCase()}catch(e){return ''}};
+  const mk=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+  const heart='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.4-9.2-8.6C1.2 8.2 3 4.8 6.4 4.5c2-.2 3.9.9 5.6 3 1.7-2.1 3.6-3.2 5.6-3 3.4.3 5.2 3.7 3.6 6.9C19 15.6 12 20 12 20z"/></svg>';
+  const render=()=>{
+    const L=el('wList');L.textContent='';
+    el('wCount').hidden=!wishes.length;el('wEmpty').hidden=!!wishes.length;
+    el('wCountT').textContent=wishes.length+(wishes.length===1?' blessing received':' blessings received');
+    for(const w of wishes.slice(0,shown)){
+      const c=mk('article','wcard'),h=mk('div','whead'),t=mk('div');
+      h.append(mk('span','wav',ini(w.name)||'?'));t.append(mk('p','wname',w.name),mk('p','wdate',fmt(w.ts)));h.append(t);
+      const b=mk('button','wlike'+(liked[w.id]?' on':''));b.type='button';b.innerHTML=heart;b.append(mk('span',null,w.likes?String(w.likes):''));
+      b.setAttribute('aria-label','Like this wish');
+      b.addEventListener('click',async()=>{if(liked[w.id])return;liked[w.id]=1;try{localStorage.setItem('na-liked',JSON.stringify(liked))}catch(e){}
+        w.likes=(w.likes||0)+1;render();
+        try{await fetch(DB+'/'+encodeURIComponent(w.id)+'/likes.json',{method:'PUT',body:JSON.stringify({'.sv':{increment:1}})})}catch(e){}});
+      const mm=mk('p','wmsg',w.msg);mm.dir='auto';c.append(h,mm,b);L.append(c);
+    }
+    el('wMore').hidden=wishes.length<=shown;
+  };
+  const load=async()=>{
+    try{const r=await fetch(DB+'.json?orderBy=%22ts%22&limitToLast=300');if(!r.ok)return;const o=await r.json()||{};
+      wishes=Object.keys(o).map(id=>({id,name:String(o[id].name||''),msg:String(o[id].msg||''),ts:Number(o[id].ts)||0,likes:Number(o[id].likes)||0})).sort((a,b)=>b.ts-a.ts);render();
+    }catch(e){}
+  };
+  el('wMore').addEventListener('click',()=>{shown+=6;render()});
+  el('wForm').addEventListener('submit',async e=>{
+    e.preventDefault();const n=el('wName').value.trim(),m=el('wMsg').value.trim(),note=el('wNote');
+    if(!n){note.textContent='Please write your name.';el('wName').focus();return}
+    if(!m){note.textContent='Please write your wish or du\'a.';el('wMsg').focus();return}
+    el('wSend').disabled=true;note.textContent='Sending your wish...';
+    try{const r=await fetch(DB+'.json',{method:'POST',body:JSON.stringify({name:n.slice(0,60),msg:m.slice(0,600),ts:{'.sv':'timestamp'}})});
+      if(!r.ok)throw 0;el('wMsg').value='';note.textContent='Jazakallah khair! Your wish has been added.';await load();
+    }catch(err){note.textContent='Your wish could not be sent. Please check your internet connection and try again.'}
+    el('wSend').disabled=false;
+  });
+  load();setInterval(load,30000);
 
   // share
   const url=location.href.split('#')[0];
