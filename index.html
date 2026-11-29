@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nidha &amp; Anas – Nikah &amp; Wedding Reception</title>
+<meta name="description" content="Nikah of Fathimathul Nidha U & Anas MK — Saturday 26 December 2026, Darussalam Masjid, Dharmadam">
+<meta name="theme-color" content="#5a1520">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+  --wine:#6d1a25;--wine-d:#4b1119;--wine-l:#8d2a35;--blush:#f8eeed;--blush2:#f2e2e1;--ivory:#fffaf6;
+  --gold:#b48d55;--gold-d:#87652f;--gold-l:#e2c48f;--ink:#3a1d21;--soft:#6e4e52;--line:#e7d2d0;
+  --serif:"Cormorant Garamond",Georgia,serif;--caps:Cinzel,"Trajan Pro",Georgia,serif;--ar:Amiri,"Noto Naskh Arabic",serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--blush);color:var(--ink);font:20px/1.6 var(--serif);overflow-x:clip;-webkit-font-smoothing:antialiased}
+::selection{background:var(--wine);color:#fff}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.caps{font-family:var(--caps);letter-spacing:.22em;text-transform:uppercase}
+.label{font:500 12px/1.4 var(--caps);letter-spacing:.24em;text-transform:uppercase;color:var(--wine-l)}
+.rule{display:block;width:56px;height:1px;background:var(--wine-l);margin:22px 0}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:15;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(4vw,18px);background:linear-gradient(90deg,var(--wine-d),var(--wine));color:#f6e6e3;transform:translateY(-100%);transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.opened .nav{transform:none}
+.nav .mono{font:italic 500 20px/1 var(--serif);letter-spacing:.14em}
+.nav ul{display:flex;gap:clamp(14px,3vw,30px);list-style:none;margin:0;padding:0}
+.nav a{font:500 11px/1 var(--caps);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;opacity:.85}
+.nav a:hover{opacity:1}
+.progress{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold-l)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;background:linear-gradient(180deg,#fbf8f6 0%,#eef0f1 30%,#f6f1ef 62%,#fffaf8 100%);padding:clamp(28px,5vh,48px) 18px clamp(34px,6vh,56px)}
+.hero::before{content:"";position:absolute;inset:12px;border:1px solid rgba(180,141,85,.35);pointer-events:none;z-index:4}
+.clouds{position:absolute;inset:0;z-index:1;pointer-events:none}
+.cl{position:absolute;border-radius:50%;background:#fff;filter:blur(30px);opacity:.55;animation:drift var(--t) ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(var(--dx))}}
+.photo{position:absolute;top:clamp(118px,17vh,160px);left:0;right:0;bottom:0;z-index:0;overflow:hidden;background:#eef0f1;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%);mask-image:linear-gradient(180deg,transparent 0,#000 14%)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;transform-origin:50% 40%;animation:kb 24s ease-in-out infinite alternate}
+.photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:0;transition:opacity .8s}
+.photo.vid-ready video{opacity:1}
+.photo.vid-ready img{animation:none}
+@keyframes kb{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.12) translateY(-1.5%)}}
+.mist{position:absolute;left:-10%;right:-10%;bottom:-4%;height:42%;z-index:1;pointer-events:none}
+.mist span{position:absolute;bottom:0;width:70%;height:100%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,0));filter:blur(8px);animation:mist 26s ease-in-out infinite alternate}
+.mist span:nth-child(1){left:-5%;animation-duration:30s}
+.mist span:nth-child(2){left:35%;height:80%;animation-duration:24s;animation-direction:alternate-reverse}
+.mist span:nth-child(3){left:15%;height:60%;bottom:10%;opacity:.7;animation-duration:36s}
+@keyframes mist{to{transform:translateX(12%)}}
+.veil{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(255,252,250,0) 0%,rgba(255,252,250,0) 34%,rgba(255,252,250,0) 50%,rgba(255,250,248,.78) 70%,rgba(255,250,248,.95) 84%,#fffaf8 100%);transition:opacity 1.2s}
+.top,.bottom{position:relative;z-index:3}
+.drape{position:absolute;top:0;left:0;width:min(40vw,380px);height:80%;z-index:1;opacity:.75;pointer-events:none;animation:sway 9s ease-in-out infinite alternate;transform-origin:0 0}
+.drape.r{left:auto;right:0;transform:scaleX(-1);transform-origin:100% 0;animation-name:sway-r}
+@keyframes sway{to{transform:skewX(1.5deg)}}@keyframes sway-r{from{transform:scaleX(-1)}to{transform:scaleX(-1) skewX(1.5deg)}}
+.bism{font:400 clamp(44px,9vw,62px)/1.2 var(--ar);color:var(--gold-d);margin:0}
+.top .caps{font-size:11px;color:var(--wine-l);margin:6px 0 0}
+.bottom{margin-top:auto;display:flex;flex-direction:column;align-items:center}
+.couple{margin:0;font:500 clamp(36px,8.6vw,62px)/1.08 var(--serif);letter-spacing:.07em;text-transform:uppercase;color:var(--wine-d)}
+.couple .and{display:block;font:italic 400 .5em/1.5 var(--serif);letter-spacing:0;text-transform:none;color:var(--gold-d)}
+.hero .rule{background:var(--gold);margin:20px auto 14px}
+.hero .when{font:italic 500 19px/1.3 var(--serif);color:var(--soft);margin:0}
+.open{margin-top:28px;min-height:52px;padding:0 34px;border:0;border-radius:999px;background:linear-gradient(180deg,var(--wine-l),var(--wine-d));color:#f8e9e6;font:500 12px/1 var(--caps);letter-spacing:.24em;text-transform:uppercase;cursor:pointer;box-shadow:0 14px 26px -12px rgba(75,17,25,.7);transition:transform .3s,opacity .5s}
+.open:hover{transform:translateY(-2px)}
+.scroll{position:absolute;left:50%;bottom:clamp(26px,5vh,44px);z-index:5;display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:var(--wine-l);opacity:0;visibility:hidden;transform:translate(-50%,10px);transition:opacity 1s 1.2s,transform 1s 1.2s,visibility 0s 1.2s}
+.opened .scroll{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.snd{position:absolute;right:clamp(24px,3vw,36px);bottom:clamp(26px,5vh,44px);z-index:5;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.9);color:var(--wine);display:none;place-items:center;cursor:pointer;box-shadow:0 8px 18px -10px rgba(75,17,25,.5)}
+.snd svg{width:20px;height:20px}
+.snd.on{display:grid}
+.top,.bottom{transition:opacity .9s ease,transform 1.1s cubic-bezier(.16,1,.3,1),visibility 0s .9s}
+.opened .top{opacity:0;visibility:hidden;transform:translateY(-14px)}
+.opened .bottom{opacity:0;visibility:hidden;transform:translateY(14px)}
+.photo{transition:top 1.6s cubic-bezier(.16,1,.3,1)}
+.opened .photo{top:0;-webkit-mask-image:none;mask-image:none}
+.opened .veil{opacity:.3}
+.scroll .caps{font-size:11px}
+.scroll span.c{display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(141,42,53,.45);border-radius:50%;animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+
+.locked{overflow:hidden}
+
+/* verse panel */
+.verse{position:relative;overflow:hidden;color:#f6e6e3;padding:clamp(70px,10vw,120px) max(6vw,20px) 0;background:radial-gradient(120% 80% at 85% 20%,#9a3440 0%,transparent 55%),radial-gradient(90% 70% at 10% 90%,#3d0d14 0%,transparent 60%),linear-gradient(135deg,#7a2230,#5a1520 55%,#4b1119)}
+.verse::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400'%3E%3Cpath d='M-50 120 C120 40 260 220 420 130 S700 60 700 60' stroke='%23ffffff' stroke-opacity='.05' stroke-width='40' fill='none'/%3E%3Cpath d='M-50 300 C150 220 300 380 480 280 S700 240 700 240' stroke='%23ffffff' stroke-opacity='.04' stroke-width='60' fill='none'/%3E%3C/svg%3E") center/cover;pointer-events:none}
+.verse .in{position:relative;z-index:1;max-width:760px;margin:0 auto}
+.verse .bism{font-size:clamp(46px,8vw,64px);color:var(--gold-l);text-align:left}
+.verse .caps{font-size:11px;color:#e7c9c4;margin:4px 0 30px}
+blockquote{margin:0;padding-left:22px;border-left:1px solid rgba(226,196,143,.6);font:italic 400 clamp(20px,3vw,24px)/1.55 var(--serif);color:#fbeeea}
+.verse cite{display:block;margin-top:14px;font:500 11px/1 var(--caps);letter-spacing:.22em;font-style:normal;color:#f0d6d1}
+.verse .bis{font:italic 400 20px/1 var(--serif);color:#f0d8d3;margin:44px 0 18px}
+.dates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:460px;border:1px solid rgba(226,196,143,.55)}
+.dates div{padding:12px 6px;text-align:center;border-left:1px solid rgba(226,196,143,.55)}
+.dates div:first-child{border-left:0}
+.dates b{display:block;font:500 clamp(24px,4.6vw,30px)/1.1 var(--caps);color:#fff4ef;white-space:nowrap}
+.dates span{font:500 11px/1 var(--caps);letter-spacing:.18em;color:#e2c0ba}
+.ticker{position:relative;z-index:1;margin:clamp(60px,8vw,90px) calc(-1*max(6vw,20px)) 0;border-top:1px solid rgba(226,196,143,.35);padding:16px 0;overflow:hidden;white-space:nowrap;background:rgba(0,0,0,.12)}
+.ticker div{display:inline-block;animation:tick 38s linear infinite;font:italic 400 20px/1 var(--serif);color:#f3dcd7}
+.ticker i{font-style:normal;color:var(--gold-l);margin:0 22px}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* countdown */
+.count{text-align:center;padding:clamp(56px,8vw,90px) 18px;background:linear-gradient(180deg,#fbf3f2,var(--blush))}
+.timer{display:inline-grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:16px;background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px -26px rgba(109,26,37,.45);border-radius:4px}
+.timer div{padding:14px clamp(12px,3.6vw,28px);border-left:1px solid var(--line)}
+.timer div:first-child{border-left:0}
+.timer b{display:block;font:500 clamp(34px,7vw,50px)/1 var(--serif);color:var(--wine);font-variant-numeric:tabular-nums lining-nums}
+.timer span{font:500 11px/1 var(--caps);letter-spacing:.2em;color:var(--soft)}
+.count .note{margin:20px 0 0;font-style:italic;color:var(--soft)}
+
+/* celebration + events */
+.sec{position:relative;padding:clamp(60px,9vw,110px) max(6vw,20px);background:var(--blush)}
+.sec .in{max-width:760px;margin:0 auto}
+h2{margin:10px 0 0;font:400 clamp(38px,6.4vw,56px)/1.08 var(--serif);color:var(--wine-d)}
+h2 em{font-style:italic;color:var(--wine-l)}
+.intro p{max-width:62ch;color:var(--ink)}
+.intro strong{font-weight:600;color:var(--wine-d)}
+.event{margin-top:clamp(56px,8vw,84px);position:relative}
+.event .no{position:absolute;right:0;top:-14px;font:300 clamp(56px,10vw,80px)/1 var(--serif);color:rgba(141,42,53,.18)}
+.event h3{margin:8px 0 0;font:400 clamp(28px,5vw,38px)/1.1 var(--caps);letter-spacing:.1em;color:var(--wine-d)}
+.card{background:linear-gradient(180deg,#fff,#fffaf9);border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 40px -30px rgba(109,26,37,.5);padding:6px 22px}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.ico{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:var(--blush2);color:var(--wine)}
+.ico svg{width:20px;height:20px}
+.row .label{font-size:11px;color:var(--soft)}
+.row .v{font:500 19px/1.3 var(--caps);letter-spacing:.04em;color:var(--wine-d)}
+.row .sub{font-style:italic;color:var(--soft);font-size:17px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:50px;margin-top:12px;border-radius:8px;text-decoration:none;font:500 12px/1 var(--caps);letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--line);background:#fff;color:var(--wine-d);cursor:pointer;width:100%}
+.btn svg{width:16px;height:16px}
+.btn.solid{background:linear-gradient(180deg,var(--wine-l),var(--wine-d));border-color:var(--wine-d);color:#f8e9e6;margin-top:18px;box-shadow:0 12px 22px -14px rgba(75,17,25,.8)}
+.btn:hover{filter:brightness(1.06)}
+
+/* family */
+.family{background:linear-gradient(180deg,var(--blush),#fbf4f3);text-align:center}
+.family h2,.family .label{text-align:center}
+.fam{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+.fam .card{padding:30px 22px}
+.fam h3{margin:0 0 14px;font:500 clamp(20px,3.4vw,24px)/1.25 var(--caps);letter-spacing:.1em;color:var(--wine-d)}
+.fam .label{display:block;margin-bottom:6px;color:var(--gold-d)}
+.fam p{margin:0;color:var(--ink)}
+.from{margin-top:34px}
+.from .label{color:var(--gold-d)}
+.from p{margin:8px 0 0;font:italic 500 24px/1.3 var(--serif);color:var(--wine-d)}
+
+/* blessing */
+.bless{text-align:center;background:#fffaf8}
+.bless .name{font:500 13px/1 var(--caps);letter-spacing:.24em;color:var(--wine-l);margin:6px 0 24px}
+.bless .ar{font:400 clamp(28px,5.4vw,40px)/1.9 var(--ar);color:var(--gold-d);margin:0 auto 12px;max-width:22ch}
+.bless .tr{font-style:italic;max-width:46ch;margin:0 auto 10px;font-size:21px}
+
+/* footer */
+footer{text-align:center;color:#f6e6e3;padding:clamp(60px,9vw,96px) 20px 40px;background:linear-gradient(135deg,#7a2230,#4b1119)}
+footer .w{font:italic 400 30px/1.2 var(--serif);margin:0 0 8px}
+footer .d{font-style:italic;color:#e8c9c3;margin:0}
+footer .names{font:500 clamp(20px,4vw,26px)/1.3 var(--caps);letter-spacing:.16em;margin:26px 0 10px;color:#fff3ef}
+footer .ven{font:500 11px/1.9 var(--caps);letter-spacing:.2em;color:#e2c0ba;margin:0}
+.share{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:30px}
+.share .btn{width:auto;padding:0 22px;margin:0;background:transparent;color:#f8e9e6;border-color:rgba(226,196,143,.6)}
+.toast{min-height:24px;margin:14px 0 0;font-style:italic;color:var(--gold-l)}
+
+/* petals */
+.petals{position:fixed;inset:0;pointer-events:none;z-index:12;overflow:hidden}
+.pt{position:absolute;top:-30px;left:var(--x);width:var(--s);height:calc(var(--s)*.82);border-radius:150% 0 150% 0;background:var(--c);opacity:.88;animation:fall var(--d) linear var(--dl) infinite}
+@keyframes fall{0%{transform:translate3d(0,-30px,0) rotate(0)}30%{transform:translate3d(var(--w),30vh,0) rotate(130deg)}65%{transform:translate3d(calc(var(--w)*-1),66vh,0) rotate(260deg)}100%{transform:translate3d(0,106vh,0) rotate(400deg)}}
+
+/* reveal */
+.rv{opacity:.001;transform:translateY(26px);transition:opacity 1.1s cubic-bezier(.16,1,.3,1),transform 1.1s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:620px){
+  .nav ul{gap:14px}.nav a{font-size:11px;letter-spacing:.12em}
+  .fam{grid-template-columns:minmax(0,1fr)}
+  .timer div{padding:12px 10px}
+  .card{padding:4px 16px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .petals{display:none}
+  *,*::before,*::after{animation:none!important}
+  .rv{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body class="locked">
+<div class="petals" id="petals" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Sections">
+  <span class="mono">N &amp; A</span>
+  <ul><li><a href="#events">Events</a></li><li><a href="#family">Family</a></li><li><a href="#blessings">Blessings</a></li></ul>
+  <span class="progress" id="progress"></span>
+</nav>
+
+<header class="hero" id="home">
+  <div class="clouds" id="clouds" aria-hidden="true"></div>
+  <svg class="drape" viewBox="0 0 400 500" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="dg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/></linearGradient></defs><path d="M0 0H260C210 40 150 60 120 130C95 190 70 300 40 500H0Z" fill="url(#dg)" stroke="#efe2de" stroke-width="1.5"/><path d="M0 0H170C130 50 95 120 78 220C66 300 52 400 30 500" fill="none" stroke="#efe3df" stroke-width="2"/><path d="M0 0H210C160 60 120 110 100 200" fill="none" stroke="#f1e7e4" stroke-width="1.5"/></svg>
+  <svg class="drape r" viewBox="0 0 400 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H260C210 40 150 60 120 130C95 190 70 300 40 500H0Z" fill="url(#dg)" stroke="#efe2de" stroke-width="1.5"/><path d="M0 0H170C130 50 95 120 78 220C66 300 52 400 30 500" fill="none" stroke="#efe3df" stroke-width="2"/><path d="M0 0H210C160 60 120 110 100 200" fill="none" stroke="#f1e7e4" stroke-width="1.5"/></svg>
+  <div class="photo" aria-hidden="true"><img id="couple" src="couple.jpg" data-alt="https://d8j0ntlcm91z4.cloudfront.net/user_3MQxBaABTvofsJ3d65QFhGejAJb/hf_20261129_125614_810618df-0178-4187-ba8b-17f4a1e1c9e8.png" alt=""><video id="heroVid" autoplay muted loop playsinline preload="auto"><source src="hero.mp4" type="video/mp4"><source src="https://d2ol7oe51mr4n9.cloudfront.net/user_3MQxBaABTvofsJ3d65QFhGejAJb/fcb1fc73-0422-453a-a98d-2a3854f1430a.mp4" type="video/mp4"></video></div>
+  <div class="mist" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="veil" aria-hidden="true"></div>
+
+  <div class="top">
+    <p class="bism" lang="ar" aria-label="Bismillah">﷽</p>
+    <p class="caps">Nikah &amp; Wedding Reception</p>
+  </div>
+
+  <div class="bottom">
+    <h1 class="couple">Nidha<span class="and">&amp;</span>Anas</h1>
+    <span class="rule"></span>
+    <p class="when">Saturday · 26 December 2026</p>
+    <button class="open" id="open" type="button">Open Invitation</button>
+  </div>
+  <a class="scroll" href="#verse"><span class="caps">Scroll</span><span class="c"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 9l6 6 6-6"/></svg></span></a>
+  <button class="snd" id="snd" type="button" aria-label="Mute music"><svg id="sndOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 010 7M19 6a8.5 8.5 0 010 12"/></svg><svg id="sndOff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" hidden><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6M22 9l-5 6"/></svg></button>
+  <audio id="music" src="music.mp3" loop preload="none"></audio>
+</header>
+
+<section class="verse" id="verse">
+  <div class="in">
+    <p class="bism" lang="ar">﷽</p>
+    <p class="caps">Nikah &amp; Wedding Reception · 2026</p>
+    <blockquote class="rv">“And of His signs is this: He created for you, from among yourselves, spouses so that you may find rest in them, and He placed between you love and mercy. Surely in that are signs for people who reflect.”<cite>Surah Ar-Rum · 30:21</cite></blockquote>
+    <p class="bis">Bismillahi Rahmani Raheem</p>
+    <div class="dates rv">
+      <div><b>26</b><span>Date</span></div>
+      <div><b>DEC</b><span>Month</span></div>
+      <div><b>2026</b><span>Year</span></div>
+      <div><b>ASR</b><span>After</span></div>
+    </div>
+  </div>
+  <div class="ticker" aria-hidden="true"><div id="tk"></div></div>
+</section>
+
+<section class="count" aria-live="polite">
+  <p class="label" id="ctitle">Together in</p>
+  <div class="timer" id="timer">
+    <div><b id="d">--</b><span>Days</span></div>
+    <div><b id="h">--</b><span>Hours</span></div>
+    <div><b id="m">--</b><span>Mins</span></div>
+    <div><b id="s">--</b><span>Secs</span></div>
+  </div>
+  <p class="note" id="cnote">until the Nikah, insha'Allah</p>
+</section>
+
+<section class="sec" id="events">
+  <div class="in">
+    <div class="intro rv">
+      <p class="label">The celebration</p>
+      <h2>Two days,<br><em>one blessed union</em></h2>
+      <span class="rule"></span>
+      <p>In the name of Allah, the Most Gracious, the Most Merciful — with joyful hearts we invite you to the Nikah and wedding celebrations of <strong>Fathimathul Nidha U</strong>, daughter of <strong>Mr. Ibrahim Vazhayil</strong> &amp; <strong>Mrs. Sahira Ummalil</strong>, with <strong>Anas MK</strong>, son of <strong>Mr. Abdul Azeez Karammal</strong> &amp; <strong>Mrs. Ayisha Manherikkandi</strong>.</p>
+    </div>
+
+    <article class="event rv">
+      <span class="no" aria-hidden="true">01</span>
+      <p class="label">Saturday · 26 December 2026</p>
+      <h3>Nikah Ceremony</h3>
+      <span class="rule"></span>
+      <div class="card">
+        <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><div class="label">Time</div><div class="v">After Asr prayer</div></div></div>
+        <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-7.5-7-12a7 7 0 0114 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><div><div class="label">Venue</div><div class="v">Darussalam Masjid</div><div class="sub">Dharmadam</div></div></div>
+      </div>
+      <a class="btn solid" href="https://maps.app.goo.gl/Bs8CTzMqqVcdL9zk9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-7.5-7-12a7 7 0 0114 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Venue location</a>
+      <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nikah%20of%20Nidha%20%26%20Anas&amp;dates=20261226T103000Z/20261226T123000Z&amp;details=After%20Asr%20prayer&amp;location=Darussalam%20Masjid%2C%20Dharmadam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Add to calendar</a>
+    </article>
+
+    <article class="event rv">
+      <span class="no" aria-hidden="true">02</span>
+      <p class="label">Sunday · 27 December 2026</p>
+      <h3>Wedding Reception</h3>
+      <span class="rule"></span>
+      <div class="card">
+        <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><div class="label">Time</div><div class="v">1:00 PM onwards</div></div></div>
+        <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-7.5-7-12a7 7 0 0114 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><div><div class="label">Venue</div><div class="v">Bride's residence, “Nidha's”</div><div class="sub">Near GHSS Palayad, Dharmadam</div></div></div>
+        <div class="row"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 11l8-6 8 6v9H4z"/><path d="M10 20v-5h4v5"/></svg></span><div><div class="label">Hosted by</div><div class="v">The Bride's Family</div></div></div>
+      </div>
+      <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=GHSS+Palayad+Dharmadam+Kannur" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-7.5-7-12a7 7 0 0114 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Venue location</a>
+      <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Reception%20%E2%80%93%20Nidha%20%26%20Anas&amp;dates=20261227T073000Z/20261227T110000Z&amp;location=Nidha%27s%2C%20near%20GHSS%20Palayad%2C%20Dharmadam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Add to calendar</a>
+    </article>
+  </div>
+</section>
+
+<section class="sec family" id="family">
+  <div class="in">
+    <p class="label">Two families, one bond</p>
+    <h2>With the blessings<br><em>of our families</em></h2>
+    <div class="fam">
+      <div class="card rv"><h3>Fathimathul Nidha U</h3><span class="label">Daughter of</span><p>Mr. Ibrahim Vazhayil<br>&amp; Mrs. Sahira Ummalil</p></div>
+      <div class="card rv"><h3>Anas MK</h3><span class="label">Son of</span><p>Mr. Abdul Azeez Karammal<br>&amp; Mrs. Ayisha Manherikkandi</p></div>
+    </div>
+    <div class="from rv"><span class="label">With love and compliments from</span><p>Ajmal Roshan &amp; Rashika</p></div>
+  </div>
+</section>
+
+<section class="sec bless" id="blessings">
+  <div class="in">
+    <p class="label">With love</p>
+    <h2>Barakallahu<br><em>Lakuma</em></h2>
+    <p class="name">Nidha &amp; Anas</p>
+    <p class="ar rv" lang="ar">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+    <p class="tr rv">“May Allah bless you both, send His blessings upon you, and unite you together in goodness.”</p>
+    <p class="label">The Prophetic du'a for the newly wed</p>
+  </div>
+</section>
+
+<footer>
+  <p class="w">With love &amp; du'a</p>
+  <p class="d">26 December 2026 · Dharmadam, Kerala</p>
+  <p class="names">Nidha &amp; Anas</p>
+  <p class="ven">Nikah · Darussalam Masjid, Dharmadam<br>Reception · Nidha's, near GHSS Palayad</p>
+  <div class="share">
+    <a class="btn" id="wa" href="https://wa.me/?text=You%20are%20invited%20to%20the%20Nikah%20of%20Nidha%20%26%20Anas" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20l1.3-3.9A8 8 0 1112 20a8 8 0 01-4.1-1.1z"/></svg>Share on WhatsApp</a>
+    <button class="btn" id="copy" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></svg>Copy link</button>
+  </div>
+  <p class="toast" id="toast" role="status"></p>
+</footer>
+
+<script>
+{
+  const el=id=>document.getElementById(id);
+  const calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let seed=7;const rnd=(a,b)=>{seed=(seed*9301+49297)%233280;return a+seed/233280*(b-a)};
+  const R=(a,b)=>a+Math.random()*(b-a);
+
+  // clouds
+  const cw=el('clouds');let ch='';
+  [[-12,-6,46,20,40],[64,-4,50,18,55],[30,-10,40,16,48]].forEach(([x,y,w,h,t],i)=>{ch+='<span class="cl" style="left:'+x+'%;top:'+y+'%;width:'+w+'%;height:'+h+'%;--t:'+t+'s;--dx:'+(i%2?-60:60)+'px"></span>'});
+  cw.innerHTML=ch;
+
+  // couple photo: local file first, hosted copy as fallback
+  const cp=el('couple');cp.addEventListener('error',()=>{if(cp.dataset.alt&&cp.src!==cp.dataset.alt){cp.src=cp.dataset.alt;cp.dataset.alt=''}});
+  if(cp.complete&&!cp.naturalWidth&&cp.dataset.alt){cp.src=cp.dataset.alt;cp.dataset.alt=''}
+
+  // hero video: shows its first frame on the cover, plays once when the invitation opens
+  const hv=el('heroVid'),ph=hv.parentElement;
+  const srcs=hv.querySelectorAll('source');srcs[srcs.length-1].addEventListener('error',()=>hv.remove());
+  hv.addEventListener('loadeddata',()=>ph.classList.add('vid-ready'),{once:true});
+  hv.addEventListener('playing',()=>ph.classList.add('vid-ready'));
+  if(calm){hv.removeAttribute('autoplay');hv.pause()}else{hv.play().catch(()=>{})}
+  window.__playHero=()=>{if(calm||!hv.isConnected)return;try{hv.currentTime=0}catch(e){};hv.play().catch(()=>{})};
+
+  // ticker
+  const t='Nidha <i>✦</i> Anas <i>✦</i> Nikah · 26 December 2026 <i>✦</i> Darussalam Masjid · Dharmadam <i>✦</i> Reception · 27 December 2026 <i>✦</i> ';
+  el('tk').innerHTML=t+t+t+t;
+
+  // petals
+  const box=el('petals');const cols=['#e8a3ad','#d97b89','#f3c6cc','#c95c6c','#f7dde0'];
+  const petal=()=>{const p=document.createElement('span');p.className='pt';p.style.cssText='--x:'+R(0,100)+'vw;--s:'+R(9,15)+'px;--c:'+cols[Math.floor(R(0,cols.length))]+';--d:'+R(11,19)+'s;--dl:'+R(-19,0)+'s;--w:'+R(18,55)+'px';box.appendChild(p)};
+
+  // open
+  const open=()=>{
+    document.body.classList.add('opened');document.body.classList.remove('locked');
+    if(!calm){const n=innerWidth<620?12:20;for(let i=0;i<n;i++)petal()}
+    window.__playHero&&window.__playHero();
+    const au=el('music'),sb=el('snd');
+    au.play().then(()=>sb.classList.add('on')).catch(()=>{});
+  };
+  el('open').addEventListener('click',open);
+  el('snd').addEventListener('click',()=>{const au=el('music');if(au.paused){au.play().catch(()=>{});el('sndOn').hidden=false;el('sndOff').hidden=true;el('snd').setAttribute('aria-label','Mute music')}else{au.pause();el('sndOn').hidden=true;el('sndOff').hidden=false;el('snd').setAttribute('aria-label','Play music')}});
+
+  // scroll progress
+  const pr=el('progress');
+  addEventListener('scroll',()=>{const h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+
+  // countdown: 26 Dec 2026 after Asr (~4:00 PM IST = 10:30 UTC)
+  const target=Date.UTC(2026,11,26,10,30);
+  const pad=n=>String(n).padStart(2,'0');
+  let tid;
+  const tick=()=>{
+    const diff=target-Date.now();
+    if(diff<=0){el('ctitle').textContent='Alhamdulillah';el('timer').hidden=true;el('cnote').textContent="The Nikah took place on 26 December 2026. Please keep Nidha & Anas in your du'a.";clearInterval(tid);return}
+    const s=Math.floor(diff/1000);
+    el('d').textContent=pad(Math.floor(s/86400));el('h').textContent=pad(Math.floor(s%86400/3600));el('m').textContent=pad(Math.floor(s%3600/60));el('s').textContent=pad(s%60);
+  };
+  tid=setInterval(tick,1000);tick();
+
+  // reveal
+  const rv=document.querySelectorAll('.rv');
+  if(!calm&&'IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}},{threshold:.12});
+    rv.forEach(n=>io.observe(n));
+  }else rv.forEach(n=>n.classList.add('in'));
+
+  // share
+  const url=location.href.split('#')[0];
+  const msg="Assalamu alaikum! You are warmly invited to the Nikah of Fathimathul Nidha & Anas MK on Saturday, 26 December 2026 at Darussalam Masjid, Dharmadam (after Asr). Invitation: "+url;
+  el('wa').href='https://wa.me/?text='+encodeURIComponent(msg);
+  el('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(url);el('toast').textContent='Link copied'}catch(e){el('toast').textContent='Copy this link: '+url}});
+}
+</script>
+</body>
+</html>
